@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "HN Advocacia Heloisa Nascimento Advocacia" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]:
+          - img "HN Advocacia"
+        - generic [ref=e8]:
+          - generic [ref=e9]: Heloisa Nascimento
+          - generic [ref=e10]: Advocacia
+      - button "Abrir menu" [ref=e11]
+  - main [ref=e17]:
+    - generic [ref=e20]:
+      - generic [ref=e21]: Advocacia & Consultoria
+      - img "Dra. Heloisa Nascimento" [ref=e25]
+      - generic [ref=e26]:
+        - heading "Dra. Heloísa Nascimento" [level=1] [ref=e27]
+        - paragraph [ref=e28]: Advocacia Especializada
+        - generic [ref=e29]: OAB/AL 23.428
+      - generic [ref=e31]:
+        - link "Consultoria Especializada" [ref=e32] [cursor=pointer]:
+          - /url: /contato
+        - link "Conheça Nossa História" [ref=e36] [cursor=pointer]:
+          - /url: /sobre
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: O Escritório
+        - heading "HN Advocacia & Consultoria Jurídica" [level=2] [ref=e46]: HN Advocacia &Consultoria Jurídica
+        - paragraph [ref=e47]: Um escritório comprometido com a excelência técnica, a ética e a entrega de soluções jurídicas inteligentes. Combinamos a agilidade do atendimento digital com a proximidade e o acolhimento do presencial.
+        - paragraph [ref=e48]: Cada demanda é tratada com rigor técnico para assegurar a proteção de direitos e o equilíbrio nas relações jurídicas — seja em reuniões presenciais ou através de nossas plataformas virtuais.
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - paragraph [ref=e51]: "6"
+            - paragraph [ref=e52]: Áreas de atuação
+          - generic [ref=e53]:
+            - paragraph [ref=e54]: AL
+            - paragraph [ref=e55]: OAB 23.428
+          - generic [ref=e56]:
+            - paragraph [ref=e57]: 100%
+            - paragraph [ref=e58]: Dedicação ao cliente
+        - link "Conheça mais sobre nós" [ref=e59] [cursor=pointer]:
+          - /url: /sobre
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - heading "Atendimento Personalizado" [level=3] [ref=e67]
+          - paragraph [ref=e68]: Cada caso é único e tratado com atenção individual.
+        - generic [ref=e69]:
+          - heading "Digital + Presencial" [level=3] [ref=e73]
+          - paragraph [ref=e74]: Maceió-AL e online para todo o Brasil.
+        - generic [ref=e75]:
+          - heading "Rigor Técnico" [level=3] [ref=e79]
+          - paragraph [ref=e80]: Excelência e ética em cada demanda.
+        - generic [ref=e81]:
+          - heading "Consulta Gratuita" [level=3] [ref=e85]
+          - paragraph [ref=e86]: Primeira análise sem custo para você.
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - generic [ref=e94]: Prática Jurídica
+        - heading "Áreas de Atuação" [level=2] [ref=e96]
+        - paragraph [ref=e97]: Advocacia estratégica em Cível, Família, Previdenciário, Trabalhista, Digital e Saúde
+      - generic [ref=e98]:
+        - generic [ref=e100]:
+          - heading "Direito Cível" [level=3] [ref=e105]
+          - paragraph [ref=e106]: Atuação estratégica e responsável na defesa de interesses individuais e patrimoniais, com foco na segurança de bens, negócios e relações contratuais.
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - generic [ref=e111]: Direito Imobiliário e Possessório
+            - listitem [ref=e112]:
+              - generic [ref=e115]: Elaboração e análise de contratos
+            - listitem [ref=e116]:
+              - generic [ref=e119]: Responsabilidade Civil
+            - listitem [ref=e120]:
+              - generic [ref=e123]: Reintegração de posse
+          - link "Saiba mais" [ref=e124] [cursor=pointer]:
+            - /url: /servicos
+        - generic [ref=e128]:
+          - heading "Direito de Família e Sucessões" [level=3] [ref=e133]
+          - paragraph [ref=e134]: Abordagem humanizada para a resolução de conflitos familiares, priorizando a discrição e o respeito aos laços afetivos.
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - generic [ref=e139]: Divórcio consensual e litigioso
+            - listitem [ref=e140]:
+              - generic [ref=e143]: Guarda, visitas e pensão alimentícia
+            - listitem [ref=e144]:
+              - generic [ref=e147]: Inventários, partilhas
+            - listitem [ref=e148]:
+              - generic [ref=e151]: Planejamento sucessório
+          - link "Saiba mais" [ref=e152] [cursor=pointer]:
+            - /url: /servicos
+        - generic [ref=e156]:
+          - heading "Direito Previdenciário" [level=3] [ref=e161]
+          - paragraph [ref=e162]: Atuação estratégica na busca pelos seus direitos junto ao INSS, com foco na segurança do seu futuro.
+          - list [ref=e163]:
+            - listitem [ref=e164]:
+              - generic [ref=e167]: Aposentadorias e auxílio-doença
+            - listitem [ref=e168]:
+              - generic [ref=e171]: Salário-maternidade (MEI e desempregadas)
+            - listitem [ref=e172]:
+              - generic [ref=e175]: BPC/LOAS
+            - listitem [ref=e176]:
+              - generic [ref=e179]: Revisão de benefícios negados
+          - link "Saiba mais" [ref=e180] [cursor=pointer]:
+            - /url: /servicos
+        - generic [ref=e184]:
+          - heading "Direito Trabalhista" [level=3] [ref=e189]
+          - paragraph [ref=e190]: Atuação combativa na defesa dos direitos do trabalhador, garantindo a justa reparação de irregularidades.
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - generic [ref=e195]: Verbas rescisórias e horas extras
+            - listitem [ref=e196]:
+              - generic [ref=e199]: Reconhecimento de vínculo empregatício
+            - listitem [ref=e200]:
+              - generic [ref=e203]: Rescisão indireta
+            - listitem [ref=e204]:
+              - generic [ref=e207]: Assédio moral e acidentes de trabalho
+          - link "Saiba mais" [ref=e208] [cursor=pointer]:
+            - /url: /servicos
+        - generic [ref=e212]:
+          - heading "Direito Digital" [level=3] [ref=e217]
+          - paragraph [ref=e218]: Proteção jurídica e defesa de direitos diante de conflitos e violações ocorridas no ambiente virtual.
+          - list [ref=e219]:
+            - listitem [ref=e220]:
+              - generic [ref=e223]: Remoção de conteúdo indevido
+            - listitem [ref=e224]:
+              - generic [ref=e227]: Danos morais por ofensas online
+            - listitem [ref=e228]:
+              - generic [ref=e231]: Vazamento de dados e fraudes virtuais
+            - listitem [ref=e232]:
+              - generic [ref=e235]: Proteção de privacidade
+          - link "Saiba mais" [ref=e236] [cursor=pointer]:
+            - /url: /servicos
+        - generic [ref=e240]:
+          - heading "Direito à Saúde" [level=3] [ref=e245]
+          - paragraph [ref=e246]: Defesa jurídica especializada diante de negativas de cobertura e reajustes abusivos por parte dos planos de saúde.
+          - list [ref=e247]:
+            - listitem [ref=e248]:
+              - generic [ref=e251]: Negativas de cobertura de planos
+            - listitem [ref=e252]:
+              - generic [ref=e255]: Urgências e liminares
+            - listitem [ref=e256]:
+              - generic [ref=e259]: Cancelamentos indevidos
+            - listitem [ref=e260]:
+              - generic [ref=e263]: Medicamentos e cirurgias negadas
+          - link "Saiba mais" [ref=e264] [cursor=pointer]:
+            - /url: /servicos
+      - link "Ver todos os serviços" [ref=e268] [cursor=pointer]:
+        - /url: /servicos
+    - generic [ref=e272]:
+      - generic [ref=e273]:
+        - generic [ref=e274]: Contato
+        - heading "Fale com a Dra. Heloisa" [level=2] [ref=e276]
+      - generic [ref=e277]:
+        - generic [ref=e279]:
+          - generic [ref=e284]:
+            - heading "Envie sua mensagem" [level=3] [ref=e285]
+            - paragraph [ref=e286]: Respondemos em até 24 horas úteis
+          - generic [ref=e287]:
+            - textbox "Nome completo" [ref=e288]
+            - generic [ref=e289]:
+              - textbox "E-mail" [ref=e290]
+              - textbox "WhatsApp (com DDD)" [ref=e291]
+            - combobox [ref=e292]:
+              - option "Selecione a área *" [disabled] [selected]
+              - option "Direito Cível"
+              - option "Direito de Família e Sucessões"
+              - option "Direito Previdenciário"
+              - option "Direito Trabalhista"
+              - option "Direito Digital"
+              - option "Direito à Saúde"
+              - option "Outros"
+            - textbox "Descreva brevemente sua situação" [ref=e293]
+            - button "Solicitar Análise Gratuita" [ref=e294]
+        - generic [ref=e299]:
+          - link [ref=e300] [cursor=pointer]:
+            - /url: https://wa.me/558296351427
+            - generic [ref=e304]:
+              - paragraph [ref=e305]: Chamar no WhatsApp
+              - paragraph [ref=e306]: (82) 9 9635-1427 · Atendimento rápido
+          - generic [ref=e309]:
+            - heading "📍 Localização" [level=4] [ref=e310]:
+              - generic [ref=e311]: 📍
+              - text: Localização
+            - paragraph [ref=e312]: "Av. Dr. Fábio Wanderley, nº 2 — 1º andarMaceió — AL · CEP: 57072-760"
+            - paragraph [ref=e313]: Atendimento também online para todo o Brasil
+          - generic [ref=e314]:
+            - heading "🕒 Horário" [level=4] [ref=e315]:
+              - generic [ref=e316]: 🕒
+              - text: Horário
+            - generic [ref=e317]:
+              - generic [ref=e318]: Segunda a Sexta
+              - generic [ref=e319]: 8h às 18h
+            - generic [ref=e320]:
+              - generic [ref=e321]: Sábado e Domingo
+              - generic [ref=e322]: Fechado
+          - generic [ref=e323]:
+            - heading "✦ Redes Sociais" [level=4] [ref=e324]:
+              - generic [ref=e325]: ✦
+              - text: Redes Sociais
+            - generic [ref=e326]:
+              - link "Instagram @heloisanacimentoadv" [ref=e327] [cursor=pointer]:
+                - /url: https://instagram.com/heloisanacimentoadv
+                - generic [ref=e330]: Instagram
+                - generic [ref=e331]: "@heloisanacimentoadv"
+              - link "WhatsApp (82) 9 9635-1427" [ref=e332] [cursor=pointer]:
+                - /url: https://wa.me/558296351427
+                - generic [ref=e335]: WhatsApp
+                - generic [ref=e336]: (82) 9 9635-1427
+    - generic [ref=e338]:
+      - generic [ref=e340]:
+        - generic [ref=e341]:
+          - heading "HN Advocacia & Consultoria" [level=3] [ref=e342]
+          - paragraph [ref=e343]: Combinamos a agilidade do atendimento digital com a proximidade do presencial, oferecendo consultoria personalizada com excelência técnica, ética e estratégia.
+        - generic [ref=e344]:
+          - heading "Áreas de Atuação" [level=4] [ref=e345]
+          - list [ref=e346]:
+            - listitem [ref=e347] [cursor=pointer]:
+              - generic [ref=e348]: ›
+              - text: Direito Cível
+            - listitem [ref=e349] [cursor=pointer]:
+              - generic [ref=e350]: ›
+              - text: Direito de Família e Sucessões
+            - listitem [ref=e351] [cursor=pointer]:
+              - generic [ref=e352]: ›
+              - text: Direito Previdenciário
+            - listitem [ref=e353] [cursor=pointer]:
+              - generic [ref=e354]: ›
+              - text: Direito Trabalhista
+            - listitem [ref=e355] [cursor=pointer]:
+              - generic [ref=e356]: ›
+              - text: Direito Digital
+            - listitem [ref=e357] [cursor=pointer]:
+              - generic [ref=e358]: ›
+              - text: Direito à Saúde
+        - generic [ref=e359]:
+          - heading "Contato" [level=4] [ref=e360]
+          - list [ref=e361]:
+            - listitem [ref=e362]:
+              - link "(82) 9 9635-1427" [ref=e363] [cursor=pointer]:
+                - /url: tel:+5582996351427
+            - listitem [ref=e366]:
+              - link "heloisanascimentto.adv@gmail.com" [ref=e367] [cursor=pointer]:
+                - /url: mailto:heloisanascimentto.adv@gmail.com
+            - listitem [ref=e370]:
+              - link "✓ WhatsApp" [ref=e371] [cursor=pointer]:
+                - /url: https://wa.me/558296351427
+                - generic [ref=e372]: ✓
+                - text: WhatsApp
+            - listitem [ref=e373]: 📍 Av. Dr. Fábio Wanderley, nº 2, 1º andar — Maceió/AL
+      - generic [ref=e374]:
+        - paragraph [ref=e375]: © 2025 HN Advocacia & Consultoria Jurídica. Todos os direitos reservados.
+        - paragraph [ref=e376]: OAB/AL 23.428
+  - button "Open Next.js Dev Tools" [ref=e382] [cursor=pointer]

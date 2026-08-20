@@ -1,0 +1,172 @@
+@config "../../tailwind.config.js";
+
+/* Tailwind Utilities (v4) */
+@tailwind utilities;
+
+/* Reset global — garante que header fixed fique colado no topo */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+
+/* src/app/globals.css */
+.nav-link {
+  color: white !important;
+}
+
+.nav-link:hover {
+  color: white !important;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Para o link ativo */
+.nav-link.bg-white {
+  color: #630339 !important;
+  background-color: white !important;
+}
+
+/* Remove a cor azul padrão dos links */
+a {
+  -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
+}
+
+a:visited, a:link, a:active {
+  color: inherit;
+}
+/* Variáveis de fonte e cores */
+:root {
+  --font-sans: 'Geist', sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* Cores para os cards */
+  --neutral-primary-soft: #f9fafb;
+  --border-default: #e5e7eb;
+  --text-heading: #111827;
+  --text-body: #4b5563;
+  --brand: #3b82f6;
+  --brand-strong: #2563eb;
+  --brand-medium: #93c5fd;
+  --radius-base: 0.5rem;
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #0c0c0c;
+    
+    /* Cores para os cards em dark mode */
+    --neutral-primary-soft: #1f2937;
+    --border-default: #374151;
+    --text-heading: #f9fafb;
+    --text-body: #d1d5db;
+    --brand: #3b82f6;
+    --brand-strong: #60a5fa;
+    --brand-medium: #1e3a8a;
+  }
+}
+
+/* Reset body e fonte padrão */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remover foco azul/padrão em links e botões */
+a, button {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Ajustes adicionais para links dentro do navbar */
+a {
+  text-decoration: none;
+}
+
+/* Botões e links com hover suave */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* ========== CLASSES PARA OS CARDS ========== */
+
+/* Backgrounds */
+.bg-neutral-primary-soft {
+  background-color: var(--neutral-primary-soft);
+}
+
+.bg-brand {
+  background-color: var(--brand);
+}
+
+.hover\:bg-brand-strong:hover {
+  background-color: var(--brand-strong);
+}
+
+/* Borders */
+.border-default {
+  border-color: var(--border-default);
+}
+
+.rounded-base {
+  border-radius: var(--radius-base);
+}
+
+/* Text colors */
+.text-heading {
+  color: var(--text-heading);
+}
+
+.text-body {
+  color: var(--text-body);
+}
+
+/* Shadows */
+.shadow-xs {
+  box-shadow: var(--shadow-xs);
+}
+
+/* Focus rings */
+.focus\:ring-brand-medium:focus {
+  --tw-ring-color: var(--brand-medium);
+}
+
+/* Classes adicionais úteis */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Botão outline alternativo */
+.btn-outline {
+  border: 1px solid var(--border-default);
+  background-color: transparent;
+  color: var(--text-heading);
+}
+
+.btn-outline:hover {
+  background-color: var(--neutral-primary-soft);
+  border-color: var(--brand);
+}
